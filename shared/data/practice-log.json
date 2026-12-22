@@ -1,6 +1,6 @@
 {
   "_note": "Owner updates quarterly. Keys are YYYY-MM-DD. All fields optional except date key.",
-  "_toggl_synced_at": "2026-12-11T01:07:10.193Z",
+  "_toggl_synced_at": "2026-12-22T15:34:13.068Z",
   "2024-09-03": {
     "minutes": 60,
     "piece": "Chopin Ballade No. 1",
@@ -299,5 +299,9 @@
     "minutes": 11,
     "piece": "EBB Tide",
     "note": "0min — EBB Tide; 11min — EBB Tide"
+  },
+  "2026-12-22": {
+    "minutes": 45,
+    "piece": "Chopin Mazurka op 17 no 4"
   }
 }
